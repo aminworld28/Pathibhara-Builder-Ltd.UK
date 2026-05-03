@@ -1,0 +1,44 @@
+PATHIBHARA BUILDER LTD - PROJECT CONTEXT
+
+1. TECH STACK (The "Bones")
+--------------------------------------------------
+- Frontend: React 18 + TypeScript (Strict mode)
+- Build System: Vite (Optimized for speed/dev experience)
+- Styling: Tailwind CSS (Modern utility-first architecture)
+- Animations: Framer Motion (Fluid transitions and component state changes)
+- Icons: Lucide React (Clean, consistent vector system)
+- Backend: Node.js + Express (Full-stack API architecture)
+- Database: MongoDB via Mongoose ODM (Scalable NoSQL storage)
+- Authentication: JWT (JSON Web Tokens) with Secure Cookie/Storage management
+
+2. CORE FEATURES (The "Muscle")
+--------------------------------------------------
+- Dynamic Service Management: Admins can create, edit, and delete service offerings directly from the dashboard.
+- Promotion System: Real-time "Offers" engine that displays limited-time deals on the homepage slider and dedicated offers page.
+- Admin Console: A protected environment for content management featuring:
+    * Secure Login (Protected by token-based authentication)
+    * Service Editor (Title, Slug, Tagline, Image, Icon selection)
+    * Offer Manager (Discount codes, custom descriptions, expiry dates)
+- Interactive Comparison: Before & After gallery showcasing project transformations.
+- Contact Engine: Functional inquiry form with SEO-optimized landing paths.
+- Responsive Excellence: Mobile-first design that adjusts density and height for optimal handheld use.
+
+3. SYSTEM FLOW (The "Path")
+--------------------------------------------------
+- Public User: Landing -> Navigation -> Service Exploration -> Offer Extraction -> Contact/Conversion.
+- Admin User: /admin (Auth Gate) -> Login -> Dashboard -> CRUD operations on Services/Offers -> Instant Web Updates.
+- Data Flow: 
+    1. Admin submits form on Dashboard.
+    2. React sends authenticated request to Express API (/api/services).
+    3. Express validates JWT and updates MongoDB.
+    4. Client-side state triggers re-fetch.
+    5. Website reflects changes globally without manual code edits.
+
+4. METHODS & ARCHITECTURE (The "Brain")
+--------------------------------------------------
+- API Patterns: RESTful architecture for all database interactions.
+- Image Strategy: High-resolution Unsplash integration with manual URL control via Admin Panel.
+- State Management: React Hooks (useState, useEffect) combined with manual "Refresh Triggers" for optimistic UI updates.
+- SEO Best Practices: Individual SEO components for every page with custom Meta Title/Description mapping.
+- Component Logic: Separated layout components (Navbar, Footer, SEO) for unified design language.
+- Seeding: Automatic data population (Seeding) on server startup to ensure the app is never empty.
